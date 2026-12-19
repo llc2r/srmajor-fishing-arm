@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Local runtime, secrets & camera config
+runtime/
+cameras.json
+*.env
+.env*
+*.key
+*.pem
+
+# Large / local captured logs & raw frames (avoid pushing bystander faces)
+dashboard_live.log
+sessions/
+snapshots/
+fishing_dataset/
+records/
+*.jsonl
+*.ply
+*.jpg
+*.jpeg
+*.png
+!docs/assets/*.jpg
+!docs/assets/*.png

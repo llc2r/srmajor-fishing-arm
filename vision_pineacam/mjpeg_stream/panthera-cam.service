@@ -1,0 +1,12 @@
+[Unit]
+Description=Panthera3D MaixCAM2 HTTP/MJPEG Camera Server
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash -lc 'exec python3 /root/cam_server_maix.py'
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

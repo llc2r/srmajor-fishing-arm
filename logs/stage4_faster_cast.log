@@ -1,0 +1,18 @@
+START ROUND 2 (cast_vel=0.78 rad/s, hook_vel=0.72 rad/s, j1=-1.5501 rad, grip_ref=+0.2966 rad, tqe=-0.74 Nm)
+  [unfold        ] DONE in 20.33s | peakVel=0.67 rad/s | peakTqe=8.46 Nm | grip=+0.2959 rad [+0.2959..+0.2966] tqe=-0.74 Nm
+  [ready_start   ] DONE in 0.38s | peakVel=0.02 rad/s | peakTqe=4.52 Nm | grip=+0.2959 rad [+0.2959..+0.2959] tqe=-0.75 Nm
+  [backswing     ] DONE in 4.13s | peakVel=0.80 rad/s | peakTqe=5.48 Nm | grip=+0.2940 rad [+0.2940..+0.2959] tqe=-0.74 Nm
+  [SNAP] r2_back captured (cam1/cam2/cam3)
+  [forward_cast  ] DONE in 2.72s | peakVel=1.13 rad/s | peakTqe=5.81 Nm | grip=+0.2871 rad [+0.2871..+0.2940] tqe=-0.74 Nm
+  [SNAP] r2_fwd captured (cam1/cam2/cam3)
+  [bobber_up     ] DONE in 1.03s | peakVel=0.87 rad/s | peakTqe=5.19 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.74 Nm
+  [bobber_down   ] DONE in 1.03s | peakVel=0.56 rad/s | peakTqe=5.04 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.75 Nm
+  [hook_set      ] DONE in 2.16s | peakVel=1.18 rad/s | peakTqe=6.42 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.75 Nm
+  [SNAP] r2_hook captured (cam1/cam2/cam3)
+  [tug_down      ] DONE in 1.93s | peakVel=1.00 rad/s | peakTqe=5.03 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.75 Nm
+  [tug_up        ] DONE in 1.51s | peakVel=0.96 rad/s | peakTqe=5.50 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.74 Nm
+  [ready_end     ] DONE in 3.12s | peakVel=0.61 rad/s | peakTqe=5.44 Nm | grip=+0.2871 rad [+0.2871..+0.2871] tqe=-0.75 Nm
+ROUND 2 COMPLETE! Folding back smoothly while keeping rod gripped...
+  [safe_fold    ] DONE in 23.03s | j3=+0.0031 rad | grip=+0.2865 rad (-0.75 Nm) | status=只读监控中
+  [lock         ] Locked back to read-only (rod stays clamped).
+  [SNAP] r2_folded captured (cam1/cam2/cam3)

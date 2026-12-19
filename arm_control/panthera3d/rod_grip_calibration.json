@@ -1,0 +1,20 @@
+{
+  "timestamp": "20261219_115936",
+  "mode": "hold_rod_continuously",
+  "open_pos_rad": 0.0195,
+  "clamp_target_rad": 0.0,
+  "clamp_vel_rad_s": 0.15,
+  "hold_torque_nm": 0.75,
+  "contact_pos_rad": 0.0195,
+  "contact_pos_deg": 1.12,
+  "contact_elapsed_s": 0.156,
+  "settled_pos_rad": 0.0195,
+  "settled_pos_deg": 1.12,
+  "settled_torque_nm": -0.3445,
+  "peak_torque_nm": 0.3482,
+  "hold_cmd_rad": 0.0,
+  "slip_warn_delta_rad": 0.12,
+  "sample_count": 28,
+  "trace_file": "E:\\Panthera3D\\fishing_dataset\\rod_grip_tests\\rod_grip_trace_20261219_115936.jsonl",
+  "snapshot_dir": "E:\\Panthera3D\\snapshots\\20261219_115938"
+}

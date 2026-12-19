@@ -1,0 +1,22 @@
+START ROUND 3: faster lift + tail acceleration + wrist press (j1=-1.5501, grip_ref=+0.2859)
+  [unfold_fast   ] DONE in 15.13s | peakVel=0.68 (J4=0.13) rad/s | peakTqe=8.47 Nm | J4end=  -0.3 deg | grip=+0.2859 rad tqe=-0.74 Nm
+  [ready_start   ] DONE in 0.39s | peakVel=0.02 (J4=0.00) rad/s | peakTqe=4.52 Nm | J4end=  -0.3 deg | grip=+0.2859 rad tqe=-0.75 Nm
+  [back_lift     ] DONE in 2.59s | peakVel=0.78 (J4=0.78) rad/s | peakTqe=5.35 Nm | J4end= +39.0 deg | grip=+0.2853 rad tqe=-0.75 Nm
+  [SNAP] r3_back captured (cam1/cam2/cam3)
+  [cast_drive    ] DONE in 1.60s | peakVel=0.96 (J4=0.96) rad/s | peakTqe=5.38 Nm | J4end= +10.1 deg | grip=+0.2853 rad tqe=-0.74 Nm
+  [cast_whip     ] DONE in 1.83s | peakVel=1.17 (J4=1.17) rad/s | peakTqe=5.91 Nm | J4end= -44.9 deg | grip=+0.2846 rad tqe=-0.75 Nm
+  [SNAP] r3_cast_press captured (cam1/cam2/cam3)
+  [bobber_up     ] DONE in 1.54s | peakVel=0.31 (J4=0.31) rad/s | peakTqe=4.83 Nm | J4end= -29.1 deg | grip=+0.2846 rad tqe=-0.75 Nm
+  [bobber_down   ] DONE in 1.56s | peakVel=0.41 (J4=0.41) rad/s | peakTqe=5.04 Nm | J4end= -44.9 deg | grip=+0.2846 rad tqe=-0.75 Nm
+  [hook_lift     ] DONE in 2.45s | peakVel=1.54 (J4=1.54) rad/s | peakTqe=6.10 Nm | J4end= +23.9 deg | grip=+0.2821 rad tqe=-0.74 Nm
+  [SNAP] r3_hook_up captured (cam1/cam2/cam3)
+  [hook_press    ] DONE in 0.76s | peakVel=1.30 (J4=1.30) rad/s | peakTqe=4.20 Nm | J4end=  +2.7 deg | grip=+0.2809 rad tqe=-0.74 Nm
+  [SNAP] r3_hook_press captured (cam1/cam2/cam3)
+  [tug_down      ] DONE in 1.25s | peakVel=0.67 (J4=0.59) rad/s | peakTqe=5.00 Nm | J4end= -20.3 deg | grip=+0.2809 rad tqe=-0.75 Nm
+  [tug_up        ] DONE in 1.62s | peakVel=0.91 (J4=0.91) rad/s | peakTqe=5.40 Nm | J4end= +16.9 deg | grip=+0.2809 rad tqe=-0.75 Nm
+  [tug_press     ] DONE in 0.83s | peakVel=0.72 (J4=0.72) rad/s | peakTqe=4.74 Nm | J4end=  -3.0 deg | grip=+0.2809 rad tqe=-0.74 Nm
+  [ready_end     ] DONE in 2.50s | peakVel=0.66 (J4=0.06) rad/s | peakTqe=5.62 Nm | J4end=  -0.4 deg | grip=+0.2802 rad tqe=-0.74 Nm
+ROUND 3 COMPLETE! Folding back smoothly while keeping rod gripped...
+  [safe_fold    ] DONE in 21.41s | j3=+0.0031 rad | grip=+0.2802 rad (-0.75 Nm) | status=只读监控中
+  [lock         ] Locked back to read-only (rod stays clamped).
+  [SNAP] r3_folded captured (cam1/cam2/cam3)

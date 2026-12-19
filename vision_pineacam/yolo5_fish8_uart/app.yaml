@@ -1,0 +1,19 @@
+id: pineacam_fish_yolo5_uart_337629
+name: Pineacam 8-Fish YOLOv5 UART
+name[zh]: 松果 CAM 八类鱼YOLO串口检测
+version: 1.0.0
+author: Hackathon Qingdao Team
+icon:
+desc: MaixHub 8-class YOLOv5 fish detector with UART2 code output 001-008
+desc[zh]: MaixHub 八类鱼 YOLOv5 目标检测，通过 UART2 输出 001-008
+exclude:
+  - __pycache__
+  - build
+  - dist
+  - .gitignore
+files:
+  - main.py
+  - app.yaml
+  - model_337629.mud
+  - model_337629_npu.axmodel
+  - model_337629_vnpu.axmodel

@@ -1,0 +1,40 @@
+{
+  "data_root": ".",
+  "wifi_ssid": "<YOUR_WIFI_SSID>",
+  "cameras": [
+    {
+      "id": "cam1",
+      "name": "left-global",
+      "ip": "192.168.x.101",
+      "usb_ip": "10.x.x.1",
+      "wifi_ip": "192.168.x.101",
+      "port": 8080,
+      "enabled": true
+    },
+    {
+      "id": "cam2",
+      "name": "right-global",
+      "ip": "192.168.x.102",
+      "usb_ip": "10.x.x.2",
+      "wifi_ip": "192.168.x.102",
+      "port": 8080,
+      "enabled": true
+    },
+    {
+      "id": "cam3",
+      "name": "wrist-first-person",
+      "ip": "192.168.x.103",
+      "usb_ip": "10.x.x.3",
+      "wifi_ip": "192.168.x.103",
+      "port": 8080,
+      "enabled": true
+    },
+    {
+      "id": "cam4",
+      "name": "reserved",
+      "ip": "",
+      "port": 8080,
+      "enabled": false
+    }
+  ]
+}

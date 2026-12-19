@@ -1,0 +1,9 @@
+BEFORE GRIP: J1..J6=[-1.552, 0.0, 0.001, -0.009, -0.023, 0.025] | Gripper=+1.1982 rad tqe=+0.014 Nm
+ARM: 200 True None
+  t= 0.5s | pos=+1.1530 rad (+66.06 deg) | vel=-0.0927 | tqe=-0.119 Nm | mode=10 | faults=[]
+  t= 4.2s | pos=+0.6076 rad (+34.81 deg) | vel=-0.1131 | tqe=-0.225 Nm | mode=10 | faults=[]
+  t= 5.2s | pos=+0.4825 rad (+27.65 deg) | vel=-0.0487 | tqe=-0.646 Nm | mode=10 | faults=[]
+  t= 6.7s | pos=+0.4367 rad (+25.02 deg) | vel=+0.0000 | tqe=-0.747 Nm | mode=10 | faults=[]
+  t= 7.8s | pos=+0.4354 rad (+24.95 deg) | vel=+0.0000 | tqe=-0.747 Nm | mode=10 | faults=[]
+GRIPPER SETTLED.
+AFTER GRIP: J1..J6=[-1.552, 0.0, 0.001, -0.009, -0.023, 0.025] | Gripper=+0.4354 rad tqe=-0.747 Nm

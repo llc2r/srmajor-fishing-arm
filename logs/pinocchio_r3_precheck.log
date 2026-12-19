@@ -1,0 +1,25 @@
+connected: True | port: COM7 | error: None
+ts: 1797672350.858 | age_s: 0.037
+control: {"armed": false, "control_active": false, "busy": false, "vel_cap": 0.24, "status": "只读监控中", "last_error": null, "q_cmd_deg": [-88.92, 0.0, 0.07, -0.54, -1.33, 1.44], "q_target_deg": [-88.92, 0.0, 0.07, -0.54, -1.33, 1.44]}
+  ID1 J1      pos=-1.5501 (-88.81 deg) vel=+0.0000 tqe=-0.079 mode=10 fault=0 dStamp=+0.502
+  ID2 J2      pos=-0.0006 ( -0.04 deg) vel=+0.0094 tqe=+0.142 mode=10 fault=0 dStamp=+0.502
+  ID3 J3      pos=+0.0019 ( +0.11 deg) vel=+0.0016 tqe=-0.190 mode=10 fault=0 dStamp=+0.502
+  ID4 J4      pos=-0.0088 ( -0.50 deg) vel=+0.0016 tqe=+0.069 mode=10 fault=0 dStamp=+0.502
+  ID5 J5      pos=-0.0226 ( -1.30 deg) vel=+0.0047 tqe=-0.021 mode=10 fault=0 dStamp=+0.502
+  ID6 J6      pos=+0.0245 ( +1.40 deg) vel=+0.0000 tqe=+0.037 mode=10 fault=0 dStamp=+0.502
+  ID7 Gripper pos=+0.2859 (+16.38 deg) vel=-0.0063 tqe=-0.742 mode=10 fault=0 dStamp=+0.502
+READY      : x=  +8.8 y=-444.0 z=+471.8 mm | tip_dir_z=+0.10 | pitch_deg= +5.7
+BACK       : x=  -2.4 y= +95.6 z=+801.2 mm | tip_dir_z=+0.99 | pitch_deg=+83.7
+CAST_MID   : x=  +6.0 y=-311.3 z=+697.3 mm | tip_dir_z=+0.65 | pitch_deg=+40.7
+CAST_072   : x=  +9.2 y=-464.7 z=+300.6 mm | tip_dir_z=-0.58 | pitch_deg=-35.5
+CAST_078   : x=  +9.0 y=-455.1 z=+288.2 mm | tip_dir_z=-0.63 | pitch_deg=-39.0
+CAST_085   : x=  +8.8 y=-443.0 z=+274.5 mm | tip_dir_z=-0.68 | pitch_deg=-43.0
+HOOK_UP    : x=  +5.3 y=-275.4 z=+758.6 mm | tip_dir_z=+0.84 | pitch_deg=+56.7
+HOOK_PRESS : x=  +6.7 y=-344.0 z=+691.4 mm | tip_dir_z=+0.58 | pitch_deg=+35.5
+--- TRAJECTORY PRECHECKS ---
+  READY->BACK         : ok=True err=None metrics={'min_gap_mm': 13.77, 'min_z_mm': 74.67, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}
+  BACK->MID           : ok=True err=None metrics={'min_gap_mm': 13.77, 'min_z_mm': 74.77, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}
+  MID->CAST_078       : ok=True err=None metrics={'min_gap_mm': 13.84, 'min_z_mm': 74.48, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}
+  CAST_078->HOOK_UP   : ok=True err=None metrics={'min_gap_mm': 13.76, 'min_z_mm': 74.48, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}
+  HOOK_UP->HOOK_PRESS : ok=True err=None metrics={'min_gap_mm': 13.77, 'min_z_mm': 74.49, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}
+  HOOK_PRESS->READY   : ok=True err=None metrics={'min_gap_mm': 13.76, 'min_z_mm': 74.5, 'worst_pair': 'link3_0 <-> link5_0', 'worst_z_link': 'link2_0'}

@@ -1,0 +1,16 @@
+START FULL CAST CYCLE (gentle speed 0.55 rad/s, j1=-1.5519 rad, grip=+0.3845 rad)
+  [backswing     ] DONE in 4.13s | peakVel=0.56 rad/s | peakTqe=5.51 Nm | grip=+0.3839 rad [+0.3839..+0.3845] tqe=-0.75 Nm
+  [SNAP] cast_back captured (cam1/cam2/cam3)
+  [forward_cast  ] DONE in 3.84s | peakVel=0.96 rad/s | peakTqe=6.13 Nm | grip=+0.3839 rad [+0.3839..+0.3839] tqe=-0.75 Nm
+  [SNAP] cast_fwd captured (cam1/cam2/cam3)
+  [bobber_up     ] DONE in 1.00s | peakVel=0.08 rad/s | peakTqe=4.83 Nm | grip=+0.3839 rad [+0.3839..+0.3839] tqe=-0.75 Nm
+  [bobber_down   ] DONE in 1.05s | peakVel=0.47 rad/s | peakTqe=4.84 Nm | grip=+0.3839 rad [+0.3839..+0.3839] tqe=-0.74 Nm
+  [hook_set      ] DONE in 2.80s | peakVel=1.05 rad/s | peakTqe=6.35 Nm | grip=+0.3701 rad [+0.3701..+0.3839] tqe=-0.75 Nm
+  [SNAP] cast_hook captured (cam1/cam2/cam3)
+  [tug_down      ] DONE in 2.39s | peakVel=0.80 rad/s | peakTqe=5.37 Nm | grip=+0.3695 rad [+0.3695..+0.3701] tqe=-0.74 Nm
+  [tug_up        ] DONE in 1.96s | peakVel=0.94 rad/s | peakTqe=5.52 Nm | grip=+0.3695 rad [+0.3695..+0.3695] tqe=-0.74 Nm
+  [ready_end     ] DONE in 3.16s | peakVel=0.68 rad/s | peakTqe=5.04 Nm | grip=+0.3695 rad [+0.3695..+0.3695] tqe=-0.74 Nm
+FULL CAST CYCLE COMPLETE! Safely folding back while keeping rod clamped...
+  [safe_fold    ] DONE in 25.10s | j3=+0.0031 rad | grip=+0.3695 rad (-0.75 Nm) | status=只读监控中
+  [lock         ] Dashboard locked back to read-only (rod stays clamped).
+  [SNAP] cast_folded captured (cam1/cam2/cam3)
