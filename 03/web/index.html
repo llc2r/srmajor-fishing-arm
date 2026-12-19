@@ -1,0 +1,12 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>A308394 · 两种写法</title>
+<style>body{background:#09252d;color:#fcf7e9;max-width:840px;margin:8vh auto;padding:0 5%;font:18px/1.75 'Microsoft YaHei',sans-serif}b,a{color:#8bf2c2}button,select{font:inherit;padding:6px 14px;border-radius:8px;border:1px solid #70958e;color:inherit;background:#164349;cursor:pointer;margin:5px}button[aria-pressed=true]{background:#92f2c3;color:#09252d}h1{font-size:clamp(26px,5vw,48px)}#eq{font:clamp(21px,5vw,46px) Georgia;color:#ffc979;padding:30px 0}hr{border:0;border-bottom:1px solid #426066;margin:32px 0}small{color:#c2d9d8}</style>
+<b>OEIS　/　A308394</b><h1>换一个素数底，结果还一样吗？</h1>
+<button onclick="show(0)">算例 6</button><button onclick="show(1)">算例 2184</button><div id=eq></div><div id=note></div><hr>
+<label>枚举素数底 ≤ <select id=p><option>7</option><option selected>31</option><option>101</option></select></label>
+<label>指数从 2 到 <select id=k><option>4</option><option selected>10</option><option>50</option></select></label>
+<p id=out></p><small>枚举用 BigInt 精确计算，只覆盖选择的范围。Lean 证明覆盖所有涉及底数 2 的正值情形。两个奇素数底仍待证明。</small><p><a href="https://github.com/yichixingguang666/open-math-agents/blob/6a99fe502a47b2842bbf32731de812d6f18cef2d/proofs/oeis-a308394.R1.H1.lean">查看 Lean 源码</a>　<a href="https://github.com/lefttosolve2/open-math-agents/actions/runs/50484255493/job/155772764775">查看机器验算</a></p>
+<script>
+const el=id=>document.getElementById(id);
+function show(i){document.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));el('eq').textContent=i?'3⁷ − 3 = 13³ − 13 = 2184':'2³ − 2 = 3² − 3 = 6';el('note').textContent=i?'3 和 13 都是奇素数。这个例子属于 H2，超出本次证明范围。':'一个底数为 2。我们证明了这类等式只能得到正值 6。'}
+function run(){let seen=new Map(),ans=[];for(let p=2;p<=+el('p').value;p++){let prime=true;for(let i=2;i*i<=p;i++)if(p%i===0)prime=false;if(!prime)continue;for(let a=2;a<=+el('k').value;a++){let n=BigInt(p)**BigInt(a)-BigInt(p),s=p+'^'+a+' − '+p;if(seen.has(n))ans.push(seen.get(n)+' = '+s+' = '+n);seen.set(n,s)}}el('out').innerText=ans.join('\n')||'范围内没有找到重复正值'}
+document.onchange=run;show(0);run()</script></html>

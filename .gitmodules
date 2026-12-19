@@ -1,0 +1,6 @@
+[submodule "02/source"]
+    path = 02/source
+    url = https://github.com/llc2r/-.git
+[submodule "05/source"]
+    path = 05/source
+    url = https://github.com/llc2r/-2.git
